@@ -22,21 +22,23 @@ De Embassy of the Free Mind zit in het Huis met de Hoofden op de Keizersgracht i
 
 |  |  |  | 
 | :--------------- | :--------------- | :--------------- |
-| ... |	[repository](...)  |	[live site](...) |
-| ... |	[repository](...)  |	[live site](...) |
-| ... |	[repository](...)  |	[live site](...) |
-| ... |	[repository](...)  |	[live site](...) |
-| ... |	[repository](...)  |	[live site](...) |
-| ... |	[repository](...)  |	[live site](...) |
-| ... |	[repository](...)  |	[live site](...) |
+| Kate |	[repository](...)  |	[live site](...) |
+| Kayleigh |	[repository](...)  |	[live site](...) |
+| Ayoub |	[repository](...)  |	[live site](...) |
+| Mathijs |	[repository](...)  |	[live site](...) |
+| Kurollos |	[repository](...)  |	[live site](...) |
+| Tom |	[repository](...)  |	[live site](...) |
+
 
 **Sprint 14: Lose Your Head**  
 
-|  |  |  | 
-| :--------------- | :--------------- | :--------------- |
-| ... |	[repository](...)  |	[live site](...) |
-| ... |	[repository](...)  |	[live site](...) |
-| ... |	[repository](...)  |	[live site](...) |
+* Alisa
+* Recep
+* Sebastiaan
+* Julia
+
+[repository](https://github.com/fdnd-agency/embassyofthefreemind)  
+[live site](...) 
 
  
 
