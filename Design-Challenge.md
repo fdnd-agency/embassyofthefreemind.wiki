@@ -13,9 +13,10 @@ De Embassy of the Free Mind zit in het Huis met de Hoofden op de Keizersgracht i
 [Website EFM](https://embassyofthefreemind.com/nl/)
 
 ### Content
+[Site map](https://github.com/fdnd-agency/embassyofthefreemind/blob/main/content/EMF/EFM%20Sitemap.pdf)
 [Prototype FDND](https://embassyofthefreemind.dev.fdnd.nl/digital-catalog)  
 [API]() - work in progress
-[Site map](https://github.com/fdnd-agency/embassyofthefreemind/blob/main/content/EMF/EFM%20Sitemap.pdf)
+
 
 ## Studentenwerk
 
