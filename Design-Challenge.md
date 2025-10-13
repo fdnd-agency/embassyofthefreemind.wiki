@@ -24,20 +24,21 @@ De Embassy of the Free Mind zit in het Huis met de Hoofden op de Keizersgracht i
 
 |  |  |  | 
 | :--------------- | :--------------- | :--------------- |
-| Kate |	[repository](...)  |	[live site](...) |
-| Kayleigh |	[repository](...)  |	[live site](...) |
-| Ayoub |	[repository](...)  |	[live site](...) |
-| Mathijs |	[repository](...)  |	[live site](...) |
-| Kurollos |	[repository](...)  |	[live site](...) |
-| Tom |	[repository](...)  |	[live site](...) |
-
+| Kate |	[repository](https://github.com/Kitkatisvibing/the-client-website)  |	[live site](https://kitkatisvibing.github.io/the-client-website/) |
+| Kayleigh |	[repository](https://github.com/Kayleighhhhh/the-client-website)  |	[live site](https://kayleighhhhh.github.io/the-client-website/) |
+| Mathijs |	[repository](https://github.com/MathijsN/the-client-website)  |	[live site](https://mathijsn.github.io/the-client-website/) |
+| Kurollos |	[repository](https://github.com/Kurollos/the-client-website)  |	[live site](https://kurollos.github.io/the-client-website/) |
+| Tom |	[repository](https://github.com/TZGaming/the-client-website)  |	[live site](https://tzgaming.github.io/the-client-website/) |
+| Ayoub |	[repository (nog geen)](...)  |	[live site (nog geen)](...) |
 
 **Sprint 14: Lose Your Head**  
 
-* Alisa
-* Recep
-* Sebastiaan
-* Julia
+|  |  |  | 
+| :--------------- | :--------------- | :--------------- |
+| Alisa |	[repository](https://github.com/fdnd-agency/embassyofthefreemind)  |	[live site](...) |
+| Recep |	[repository](https://github.com/fdnd-agency/embassyofthefreemind)  |	[live site](...) |
+| Sebastiaan |	[repository](https://github.com/fdnd-agency/embassyofthefreemind)  |	[live site](...) |
+| Julia |	[repository](https://github.com/fdnd-agency/embassyofthefreemind)  |	[live site](...) |
 
 [repository](https://github.com/fdnd-agency/embassyofthefreemind)  
 [live site](...) 
