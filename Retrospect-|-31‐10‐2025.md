@@ -1,4 +1,4 @@
-# Retrospective Sebastiaan
+# Retrospect Sebastiaan
 
 ## 🎯 The Good, the Bad and the Ugly (#121)
 
@@ -23,7 +23,7 @@
 ***
 
 
-# Retrospective Alisa
+# Retrospect Alisa
 
 ## 🎯 The Good, the Bad and the Ugly (#121)
 
@@ -48,7 +48,7 @@
 ***
 
 
-# Retrospective Recep
+# Retrospect Recep
 
 ## 🎯 The Good, the Bad and the Ugly (#121)
 
