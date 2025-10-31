@@ -18,7 +18,7 @@
 * 3 ideeën wat we nog of beter kunnen doen
 
 ## 🧠 Note to Self (#104)
-
+* Persoonlijke comment
 
 ***
 
@@ -43,7 +43,7 @@
 * 3 ideeën wat we nog of beter kunnen doen
 
 ## 🧠 Note to Self (#104)
-
+* Persoonlijke comment
 
 ***
 
@@ -68,3 +68,4 @@
 * 3 ideeën wat we nog of beter kunnen doen
 
 ## 🧠 Note to Self (#104)
+* Persoonlijke comment
