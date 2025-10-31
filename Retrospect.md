@@ -1,10 +1,10 @@
 # Retrospective Alisa
 
-## 🎯 Dare, Care, Share (#137)
+## 🎯 The Good, the Bad and the Ugly (#121)
 
-* Dare: 
-* Care:
-* Share:
+* The Good: 
+* The Bad:
+* The Ugly:
 
 ## 🏆 Original 4 (#55)
 
@@ -14,5 +14,7 @@
 * What still puzzles us?
 
 ## 💡 Three by Three (#125)
+
+* 3 ideeën wat we nog of beter kunnen doen
 
 ## 🧠 Note to Self (#104)
