@@ -27,9 +27,15 @@
 
 ## 🎯 The Good, the Bad and the Ugly (#121)
 
-* The Good: 
-* The Bad:
-* The Ugly:
+#### The Good: 
+- Overzicht/verdeling van wat elke teamlid moet doen (Projectboard) 
+
+#### The Bad:
+- De samenwerking
+- Communicatie met de opdrachtgever
+
+#### The Ugly:
+- Issues in projectboard kunnen uitgebreider zijn beschreven, ook tijdens het werken aan issue, in een commentaar ook beschrijven wat jij hebt toegevoegd zodat jouw progress beter navolgbaar is.  
 
 ## 🏆 Original 4 (#55)
 
