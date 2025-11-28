@@ -35,5 +35,12 @@ Onze arch nemesis was Ultron, wij vinden dit er bij passen omdat wij niet diep k
 ***
 
 ## Three Words ([#82](https://retromat.org/en/?id=82-78-105-48-44))
-* 
+* Everybody sums up the last iteration in 3 words
 
+*** 
+
+* Recep:
+
+* Sebastiaan: Worden gekozen omdat ik veel bezig ben geweest met bestaande components refactoren en verder functionaliteit / responsiveness te verbeteren. Ook heb ik veel geleerd door aan m'n eigen portfolio te werken.
+
+<img width="661" height="879" alt="image" src="https://github.com/user-attachments/assets/ba7a2480-f3f8-444f-92d8-b2fcf3f54926" />
