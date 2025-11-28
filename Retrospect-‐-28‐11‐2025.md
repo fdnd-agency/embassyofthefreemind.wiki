@@ -39,7 +39,7 @@ Onze arch nemesis was Ultron, wij vinden dit er bij passen omdat wij niet diep k
 
 *** 
 
-* Recep:
+* Recep: Ik heb deze woorden gekozen, omdat ik persoonlijk initiatief heb getoond door aan de slag te gaan met een api waar wij mee verder konden werken. Hierbij heb ik dus gewerkt aan het meedenken aan welke tables met welke strings we nodig hadden voor ons project.
 
 * Sebastiaan: Worden gekozen omdat ik veel bezig ben geweest met bestaande components refactoren en verder functionaliteit / responsiveness te verbeteren. Ook heb ik veel geleerd door aan m'n eigen portfolio te werken.
 
