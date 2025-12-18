@@ -42,4 +42,7 @@ Why do we do retrospects?
 - Look at how much progress we have made this sprint and how much are backlog has increased (burn-up/burn-down chart).
 - Improve morale
 
+Positive and True
+
+What did you improve most on this sprint?
 
