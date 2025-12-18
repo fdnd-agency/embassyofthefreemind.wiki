@@ -45,5 +45,5 @@ Why do we do retrospects?
 
 Positive and True
 
-What did you improve most on this sprint?
+What did you improve most on this sprint? and what part of that are you most proud of?
 
