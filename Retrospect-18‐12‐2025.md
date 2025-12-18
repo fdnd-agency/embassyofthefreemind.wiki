@@ -47,3 +47,5 @@ Positive and True
 
 What did you improve most on this sprint? and what part of that are you most proud of?
 
+Antwoord Alisa:  I have learned more about GSAP animations and I am proud of the fullscreen navigation menu that I have made.
+
