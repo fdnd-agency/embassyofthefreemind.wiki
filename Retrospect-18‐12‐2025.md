@@ -24,3 +24,18 @@ This will give everyone a boost and lead to a better retro.
 
 Why do we do retrospectives?
 Om te kijken hoe onze teamleden zich voelen over het samenwerking / individuele inzet van deze sprint.
+
+
+### Retrospect Sebastiaan
+
+<img width="884" height="162" alt="image" src="https://github.com/user-attachments/assets/23ce6616-19f7-4f28-a5e0-8deca4007ee2" />
+
+Why do we do retrospects?
+
+- To improve for next sprint. (kaizen)
+- To see if we're dealing with the same issue's
+- Check in how everyone's feeling about the project
+- Look at how much progress we have made this sprint and how much are backlog has increased (burn-up/burn-down chart).
+- Improve morale
+
+
