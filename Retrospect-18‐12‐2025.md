@@ -30,6 +30,7 @@ Om te kijken hoe onze teamleden zich voelen over het samenwerking / individuele 
 
 Was deze sprint uitdagend voor jou? Heb jij nieuwe technieken kunnen leren en jouw creativiteit bevorderen?
 
+Antwoord Sebas: Deze sprint was 6.7/10 uitdagend. Ik heb geleerd met Threlte te werken. Ik had al ervaring met 3djs maar ik vind Threlte wel makkelijker werken. Ik vond het lastig om use cases te bedenken voor de nieuwe threlte/ de nieuwe css features. Dus ik weet niet in hoeverre mijn creativiteit bevorderd is.
 ## Retrospect Sebastiaan
 
 <img width="884" height="162" alt="image" src="https://github.com/user-attachments/assets/23ce6616-19f7-4f28-a5e0-8deca4007ee2" />
