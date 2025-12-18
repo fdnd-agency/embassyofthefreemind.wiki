@@ -20,13 +20,17 @@ This will give everyone a boost and lead to a better retro.
 
 ## Retrospect Alisa
 
+### Temperature reading 
 <img width="674" height="679" alt="image" src="https://github.com/user-attachments/assets/c35f2a2e-8d08-465c-bc6e-df5bc0a930d4" />
 
-Why do we do retrospectives?
-Om te kijken hoe onze teamleden zich voelen over het samenwerking / individuele inzet van deze sprint.
+### Why do we do retrospectives?
+Om te kijken hoe onze teamleden zich voelen over het samenwerking / individuele inzet van deze sprint goed is gegaan?
 
+### Positive and True
 
-### Retrospect Sebastiaan
+Was deze sprint uitdagend voor jou? Heb jij nieuwe technieken kunnen leren en jouw creativiteit bevorderen?
+
+## Retrospect Sebastiaan
 
 <img width="884" height="162" alt="image" src="https://github.com/user-attachments/assets/23ce6616-19f7-4f28-a5e0-8deca4007ee2" />
 
