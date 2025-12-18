@@ -17,3 +17,10 @@ What were you most happy about yesterday?
 Ask your neighbor the question. Then your neighbor asks their neighbor on the other side the same question and so on until everyone has answered and asked.
 
 This will give everyone a boost and lead to a better retro.
+
+## Retrospect Alisa
+
+<img width="674" height="679" alt="image" src="https://github.com/user-attachments/assets/c35f2a2e-8d08-465c-bc6e-df5bc0a930d4" />
+
+Why do we do retrospectives?
+Om te kijken hoe onze teamleden zich voelen over het samenwerking / individuele inzet van deze sprint.
