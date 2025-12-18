@@ -50,3 +50,8 @@ What did you improve most on this sprint? and what part of that are you most pro
 
 Antwoord Alisa:  I have learned more about GSAP animations and I am proud of the fullscreen navigation menu that I have made.
 
+## What can we do better in the final sprint
+Make a good planning at the start of the sprint. and make sure we first do the assigned tasks.
+Be stricter with deadlines.
+Don't add a lot more new things to the backlog.
+Create issue's for finalizing the small things (heading, margins, fonts)
