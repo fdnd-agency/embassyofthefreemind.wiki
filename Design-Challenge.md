@@ -17,7 +17,11 @@ De Embassy of the Free Mind zit in het Huis met de Hoofden op de Keizersgracht i
 [Prototype FDND](https://embassyofthefreemind.dev.fdnd.nl/digital-catalog)  
 [API]() - work in progress
 
+### Links
+[repository](https://github.com/fdnd-agency/embassyofthefreemind)  
+[live site](https://embassyofthefreemind.dev.fdnd.nl/) 
 
+<!--
 ## Studentenwerk
 
 **Sprint 2: The Client**  
@@ -39,9 +43,8 @@ De Embassy of the Free Mind zit in het Huis met de Hoofden op de Keizersgracht i
 | Recep |	[repository](https://github.com/fdnd-agency/embassyofthefreemind)  |	[live site](...) |
 | Sebastiaan |	[repository](https://github.com/fdnd-agency/embassyofthefreemind)  |	[live site](...) |
 | Julia |	[repository](https://github.com/fdnd-agency/embassyofthefreemind)  |	[live site](...) |
+-->
 
-[repository](https://github.com/fdnd-agency/embassyofthefreemind)  
-[live site](...) 
 
  
 
